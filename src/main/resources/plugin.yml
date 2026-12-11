@@ -1,0 +1,11 @@
+name: SimpleNpc
+version: 1.0
+main: id.snpc.SimpleNpc
+api-version: '1.21'
+commands:
+  npc:
+    description: Manage NPCs
+    usage: /npc <summon|remove|list|id|reload>
+permissions:
+  simplenpc.admin:
+    default: op

@@ -1,0 +1,7 @@
+# Command used by the "Teleport to world" setting (run by the console).
+# %player% = player name, %world% = the world set on the NPC.
+# Multiverse-Core 5: "mv tp %player% %world%"   Older versions: "mvtp %player% %world%"
+teleport-command: "mv tp %player% %world%"
+
+# Which click triggers an NPC: left, right or both
+click: both
